@@ -17,7 +17,6 @@ import androidx.fragment.app.Fragment;
 public class FragmentSecond extends Fragment {
 
     public FragmentSecond() {
-        // Required empty constructor
     }
 
     @Nullable
