@@ -1,17 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
-<menu xmlns:android="http://schemas.android.com/apk/res/android">
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
     <item
-    android:icon="@drawable/baseline_home_24"
-    android:id="menuHome"
-    android:title="Home" />
+        android:id="@+id/menuHome"
+        android:icon="@drawable/baseline_home_24"
+        android:title="@string/home"
+        app:showAsAction="ifRoom" />
 
     <item
+        android:id="@+id/menuFirst"
         android:icon="@drawable/one"
-        android:id="menuFirst"
-        android:title="First" />
+        android:title="Dash"
+        app:showAsAction="ifRoom" />
 
     <item
+        android:id="@+id/menuSecond"
         android:icon="@drawable/two"
-        android:id="menuSeconed"
-        android:title="Seconed" />
+        android:title="Exit"
+        app:showAsAction="ifRoom" />
 </menu>

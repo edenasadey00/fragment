@@ -4,18 +4,35 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".FragmentFirst"
-    android:background="#5DB4BD">
+    android:background="#71AECA">
 
     <!-- TODO: Update blank fragment layout -->
     <TextView
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:text="First"
+        android:text="Dash"
         android:textAlignment="center"
         android:textColor="@color/white"
         android:textSize="15dp"
 
 
         />
+
+    <Button
+        android:layout_width="wrap_content"
+        android:id="@+id/Logout"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="250dp"
+        android:text="Logout" />
+
+    <Button
+        android:layout_width="wrap_content"
+        android:id="@+id/Exit"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="300dp"
+        android:text="Exit" />
+
 
 </FrameLayout>
