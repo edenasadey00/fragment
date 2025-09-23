@@ -41,7 +41,6 @@ public class FragmentSecond extends Fragment {
             } else {
                 Toast.makeText(getActivity(), "Login successful for: " + username, Toast.LENGTH_SHORT).show();
 
-                // Save to SharedPreferences (optional)
                 if (getActivity() != null) {
                     getActivity()
                             .getSharedPreferences("table", Context.MODE_PRIVATE)
