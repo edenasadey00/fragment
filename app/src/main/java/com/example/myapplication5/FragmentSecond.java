@@ -32,7 +32,6 @@ public class FragmentSecond extends Fragment {
         Button buttonLogin = view.findViewById(R.id.Login);
         Button buttonCancel = view.findViewById(R.id.Cancel);
 
-        // LOGIN BUTTON
         buttonLogin.setOnClickListener(v -> {
             String username = editUsername.getText().toString().trim();
             String password = editPassword.getText().toString().trim();
