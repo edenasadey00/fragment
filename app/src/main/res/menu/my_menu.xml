@@ -10,12 +10,12 @@
     <item
         android:id="@+id/menuFirst"
         android:icon="@drawable/one"
-        android:title="Dash"
+        android:title="Exit"
         app:showAsAction="ifRoom" />
 
     <item
         android:id="@+id/menuSecond"
         android:icon="@drawable/two"
-        android:title="Exit"
+        android:title="Dash"
         app:showAsAction="ifRoom" />
 </menu>

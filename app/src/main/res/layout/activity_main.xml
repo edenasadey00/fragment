@@ -13,17 +13,19 @@
         android:layout_width="match_parent"
         android:layout_height="match_parent"
         android:layout_above="@id/navigation"
-        android:layout_marginBottom="124dp" >
+        android:layout_marginBottom="-51dp">
+
 
         <TextView
-            android:layout_width="match_parent"
-            android:layout_height="613dp"
-            android:layout_marginTop="150dp"
+            android:layout_width="160dp"
+            android:layout_height="69dp"
             android:text="welcome"
             android:textAlignment="center"
-            android:textSize="50dp"
+            android:textSize="30dp"
 
-            />
+            >
+
+        </TextView>
     </FrameLayout>
 
     <com.google.android.material.bottomnavigation.BottomNavigationView
@@ -31,7 +33,7 @@
         android:layout_width="match_parent"
         android:layout_height="121dp"
         android:layout_alignParentBottom="true"
-        android:layout_marginBottom="-3dp"
+        android:layout_marginBottom="-4dp"
         app:menu="@menu/my_menu" />
 
 
